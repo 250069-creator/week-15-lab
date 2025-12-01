@@ -1,0 +1,98 @@
+// #include <iostream>
+// using namespace std;
+// Problem 1
+// void Swap ( int *a, int *b, int *c) {
+//     int temp = *a;
+//     *a = *b;
+//     *b = *c;
+//     *c = temp;
+// }
+// int main() {
+//     int a=3, b=7, c=10;
+//     Swap(&a, &b, &c);
+//     cout<<a<<" "<<b<<" "<<c<<endl;
+//     return 0;
+// }
+
+//Problem 2
+// int cmpAsc(int *a, int *b)  { return *a > *b; }
+// int cmpDesc(int *a, int *b) { return *a < *b; }
+// void sortWithComparator(int *arr, int n, int (*cmp)(int*, int*)) {
+//     for (int i = 0; i < n; i++)
+//         for (int j = 0; j < n - 1; j++)
+//             if (cmp(&arr[j], &arr[j+1])) {
+//                 int temp = arr[j];
+//                 arr[j] = arr[j+1];
+//                 arr[j+1] = temp;
+//             }
+// }
+// int main() {
+//     int a[] = {5, 2, 9, 1};
+//     int n = 4;
+//     sortWithComparator(a, n, cmpAsc);
+//     cout << "ascending: ";
+//     for (int i = 0; i < n; i++) cout << a[i] << " ";
+//     int b[] = {5, 2, 9, 1};
+//     sortWithComparator(b, n, cmpDesc);
+//     cout << "descending:";
+//     for (int i = 0;i < n;i++) cout << b[i] << " ";
+// }
+
+// Problem 4
+// int sum(int *arr, int n, int k) {
+//     int sum = 0;
+//     int *p = arr;
+//     while (p < arr + n) {
+//         sum += *p;
+//         p += k;
+//     }
+//     return sum;
+// }
+// int main() {
+//     int a[] = {4,1,7,3,9};
+//     int n = 5, k = 2;
+//     cout << sum(a, n, k) << endl;
+//     return 0;
+// }
+
+
+// Pronlem 5
+// void insert(int *arr, int n, int v) {
+//     int *p = arr + n - 2;
+//     while (p >= arr  &&  *p > v) {
+//         *(p + 1) = *p;
+//         p--;
+//     }
+//     *(p + 1) = v;
+// }
+// int main() {
+//     int a[5] = {1, 4, 6, 9, 0};
+//     int n = 5, v = 5;
+//     insert(a, n, v);
+//     for (int i = 0; i < n; i++)
+//         cout << a[i] << " ";
+// }
+
+// Problem 6
+// void target (int *arr, int size, int target) {
+//     int *s=arr;
+//    
+// Problem 10
+// void removeSpaces(char *s) {
+//     char *read = s;
+//     char *write = s;
+//     while (*read != '\0') {
+//         if (*read != ' ') {
+//             *write = *read;
+//             write++;
+//         }
+//         read++;
+//     }
+//     *write = '\0';
+// }
+// int main() {
+//     char text[] = " c++ is fun";
+//     removeSpaces(text);
+//     cout << text << endl;
+//     return 0;
+// }
